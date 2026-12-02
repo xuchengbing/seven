@@ -1,0 +1,4 @@
+com.test.system.api.factory.RemoteUserFallbackFactory
+com.test.system.api.factory.RemoteLogFallbackFactory
+com.test.system.api.factory.RemoteFileFallbackFactory
+com.test.system.api.config.RemoteFileAutoConfiguration

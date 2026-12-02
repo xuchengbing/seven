@@ -1,0 +1,2 @@
+com.test.common.log.service.AsyncLogService
+com.test.common.log.aspect.LogAspect

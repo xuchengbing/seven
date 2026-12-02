@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://maven.apache.org/POM/4.0.0"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <groupId>com.test</groupId>
+        <artifactId>test</artifactId>
+        <version>3.6.8</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <modules>
+        <module>test-common-log</module>
+        <module>test-common-core</module>
+        <module>test-common-redis</module>
+        <module>test-common-seata</module>
+        <module>test-common-swagger</module>
+        <module>test-common-security</module>
+        <module>test-common-sensitive</module>
+        <module>test-common-datascope</module>
+        <module>test-common-datasource</module>
+    </modules>
+
+    <artifactId>test-common</artifactId>
+    <packaging>pom</packaging>
+
+    <description>
+        test-common通用模块
+    </description>
+
+</project>

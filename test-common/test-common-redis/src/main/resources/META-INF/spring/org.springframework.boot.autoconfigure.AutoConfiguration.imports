@@ -1,0 +1,2 @@
+com.test.common.redis.configure.RedisConfig
+com.test.common.redis.service.RedisService
